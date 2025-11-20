@@ -29,4 +29,4 @@ WINEDLLOVERRIDES="winmm=n,b" mangohud %command%
 ```
 
 ### Checking other configurations
-You can see common launch options used by other players on [ProtonDB](https://www.protondb.com/). Make sure you understand each part of a launch option before using it. Using random settings can cause performance or stability issues.
+You can see common launch options used by other players on [ProtonDB](https://www.protondb.com/). Make sure you understand each part of a launch option before using it, as using random settings can cause performance or stability issues.
