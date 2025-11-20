@@ -6,8 +6,10 @@ Libraries are scripts that extend the functionality of the game. They run with t
 
 # Using Libraries
 Your mod can depend on libraries by including the GUID in `mod-meta.yaml`. These libraries will be installed automatically when the mod is installed, without the library being bundled with the mod.
-An example of this from the mod meta of the Yakuza 5 Co-op mod:
-`Dependencies: 79f1ce9b-e09c-447a-a3e8-a36ce886e1b0`<br><br>
+
+An example of this from the mod meta of the Yakuza 5 Co-op mod:\
+`Dependencies: 79f1ce9b-e09c-447a-a3e8-a36ce886e1b0`
+
 The line above makes it clear that the mod depends on Y5Lib. Dependencies are separated by `;`
 
 # Creating Libraries
