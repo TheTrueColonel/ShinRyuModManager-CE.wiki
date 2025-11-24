@@ -1,4 +1,4 @@
-Linux and Steam Deck users may need to adjust launch options for mods to work correctly, as Wine and Proton do not always load `dinput8.dll` or `winmm.lj` automatically. Some games may load one of them on their own, but it is recommended to explicitly set one using the overrides below.
+Linux and Steam Deck users may need to adjust launch options for mods to work correctly, as Wine and Proton do not always load `dinput8.dll` or `winmm.dll` automatically. Some games may load one of them on their own, but it is recommended to explicitly set one using the overrides below.
 
 ## Steam Launch Options
 ### Using dinput8.dll
