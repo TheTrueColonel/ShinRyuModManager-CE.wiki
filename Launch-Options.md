@@ -6,7 +6,7 @@ Linux and Steam Deck users may need to adjust launch options for mods to work co
 WINEDLLOVERRIDES="dinput8=n,b" %command%
 ```
 
-### Using winmm.lj
+### Using winmm.dll
 ```sh
 WINEDLLOVERRIDES="winmm=n,b" %command%
 ```
