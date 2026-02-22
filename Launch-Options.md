@@ -1,14 +1,9 @@
-Linux and Steam Deck users may need to adjust launch options for mods to work correctly, as Wine and Proton do not always load `dinput8.dll` or `winmm.dll` automatically. Some games may load one of them on their own, but it is recommended to explicitly set one using the overrides below.
+Linux and Steam Deck users may need to adjust launch options for mods to work correctly, as Wine and Proton do not always load `version.dll` automatically. Some games may load one of them on their own, but it is recommended to explicitly set one using the overrides below.
 
 ## Steam Launch Options
-### Using dinput8.dll
+### Using version.dll
 ```sh
-WINEDLLOVERRIDES="dinput8=n,b" %command%
-```
-
-### Using winmm.dll
-```sh
-WINEDLLOVERRIDES="winmm=n,b" %command%
+WINEDLLOVERRIDES="version=n,b" %command%
 ```
 
 ### Non-Steam Launchers
@@ -25,7 +20,7 @@ Useful resources:
 ### Using other options
 You can include additional tools in your Steam launch options. Example with mangohud:
 ```sh
-WINEDLLOVERRIDES="winmm=n,b" mangohud %command%
+WINEDLLOVERRIDES="version=n,b" mangohud %command%
 ```
 
 ### Checking other configurations
